@@ -1,0 +1,54 @@
+CHASE EMAIL — DRAFT for Sunny to SIGN & SEND (nothing sent automatically)
+==========================================================================
+Reply on the existing thread:
+  "Nagae Line SL_UPS Tracking no. 1ZJ241818600850994"
+
+To:   Paulo Cavalcante <pcavalcante@ups.com>
+Cc:   Elena Gea <elena.gea@siilostomy.com>;
+      Santiago Collado <scollado@siilostomy.com>;
+      John Rainier <j.rainier@siilostomy.com>
+Subject: RE: [EXTERNAL] Nagae Line SL_UPS Tracking no. 1ZJ241818600850994
+
+--------------------------------------------------------------------------
+Hi Paulo,
+
+Thank you for checking with Customer Service.
+
+To move the clearance forward, please find attached the signed proforma
+invoice for this shipment. The goods are an intra-company stock transfer
+(not for resale) and should qualify for duty relief.
+
+  Shipment:  UKTURY-20260624
+  Carrier:   UPS — Worldwide Saver
+  Tracking:  1ZJ241818600850994
+  Route:     United Kingdom -> Daganzo de Arriba, Madrid, Spain
+  Contents:  25 pcs ostomy support belt (Beige, M) + 60 pcs stoma protector
+  HS code:   6212 90 00
+
+Could you please confirm:
+  1. that the attached proforma is sufficient to release the shipment, and
+  2. whether anything further is required from our side (e.g. EORI, value
+     justification, or a duty-relief declaration)?
+
+We are keen to avoid further delay at customs. Happy to provide anything
+else you need.
+
+Thank you,
+
+Sunny Onrada
+SIIL Ostomy — NAGAE LINE S.L.
+Mobile +63 917 4121627
+sonrada@siilostomy.com
+www.siilostomy.com
+--------------------------------------------------------------------------
+
+BEFORE SENDING — checklist:
+  [ ] Complete every ‹CONFIRM› field in PROFORMA-UKTURY-20260624.html
+      (VAT/EORI numbers, UK address, unit values, weights, Incoterms,
+       country of origin).
+  [ ] Export the proforma to PDF and SIGN + STAMP it.
+  [ ] Attach the signed PDF to this reply.
+  [ ] Optional faster channel: the UPS Spain self-service link
+      ("Anadir informacion") from noreply@ups.com — but those links
+      expire 5 days after each email (latest 27 Jun -> expires ~02 Jul),
+      so the broker reply above is the more reliable route.
